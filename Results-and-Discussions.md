@@ -32,14 +32,14 @@ Per base quality of Trimmed RNA sample(SRR4342137_1P)
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/ecbc6609-bfc1-4b4d-9920-1ffc8b343d4a)
 
 _1. What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
-There are four lines in each sequence in this text-based file. The sequence identification, the raw sequence letters, the same sequence identifier as the first line followed by "+" and the quality values (in ASCII characters) for the sequence are all contained in these four lines.
-ASCII characters are used to store the quality, and each character represents a unique Q score. The file name of the paired readings is same, but it ends with an indication. The sequence title designates the forward and backward reads, denoted by a 1 and a 2, respectively.
+This text-based file consists of sequences of four lines each. These four lines contain: the sequence identification; the raw sequence letters; the sequence identifier that appears in the first line followed by a "+".
+The quality is stored in ASCII characters, where each character corresponds to a different Q score. The forward and backward reads are indicated by a 1 and a 2, respectively, in the sequence title.
 
 _2. What is read preprocessing?_
-This process involves preparing raw sequencing reads for downstream analysis by improving their quality and usability. This process involves Quality check, Trimming, Quality reassessment etc.
+This process involves preparing raw sequencing reads for downstream analysis by improving their quality and usability for further analysis. This process involves Quality check, Trimming, Quality reassessment etc.
 
 _3. What parameters are of interest when looking into read quality?_
-When assessing the sequencing read quality, it is imperative to take into account multiple crucial aspects.
+When evaluating the sequencing read quality, several important factors must be considered.
 1. Base Quality Score
 2. Read Length and Distribution
 3. Content of GC
@@ -56,23 +56,21 @@ _5. How important is read preprocessing for downstream analyses and why?_
 For downstream analysis in next-generation sequencing (NGS) workflows, read preparation is essential for a number of reasons.
 1. Improving the Quality of Data
 2. Improving the Effectiveness of Analysis
-3. Increasing Accuracy of Alignment
-4. Improvement of Novo Assembly Etc.
+3. Increasing Accuracy of Alignment Etc.
 
 _6. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?_
 Issues in my RNA untrimmed data:
-Deviation from a balaced base composition across the sequence length.
-Per sequence GC content: Biased amplification
-Duplication levels:May indicate over amplification during PCR 
-Adapter content:can interfere with read mapping and contig Assembly
-These are the problems caused during subsequent analyses.
+variation over the course of the sequence from a balanced base composition.
+GC content per sequence: Improper amplification
+Duplication levels: Could be a sign of excessive PCR amplification 
+Content of the adapter may interfere with contig Assembly and read mapping.
+These are the issues that the further analysis faces.
 
 _7. How many reads have been discarded after trimming?_
 The RNA before trimming sums up to a total of 13,04,686 sequences, which is reduced to 8,28,568. On the whole 4,76,118 sequences have been discarded.
 
 _8. How can this affect your future analyses and results?_
-
-The outcomes would get better if the adapters and poor base calls were removed. It would yield results that are less likely to be inaccurate and more accurate. The results would also be affected by the loss of so much data if there were a smaller transcriptome or fewer expressions. Thus, there are trade-offs between the amount and quality of reads. Should a sizable portion of the data be removed, the output would still contain the majority of the readings. Consequently, the analyses shouldn't be significantly harmed by it.
+Eliminating the adapters and bad base cells would improve the results. It would produce more accurate and less likely to be incorrect outcomes. The quantity and quality of reads so have trade-offs. The result would to contain most of the readings even if a significant amount of the data were eliminated. Consequently, it shouldn't have a major negative impact on the analyses.
 
 _9. How is the quality of your data after trimming?_
 The quality depends on the Phred scores(Q). Any sequence with a score of 20 is considered a bad quality. In this case, the scores lie in the range of 30-40, which states that the quality of the sequences are good.
@@ -88,6 +86,6 @@ The DNA that had been trimmed already had sufficient quality. The FastQC analysi
 
 
 **Metagenome Assembly**
-This analysis is to perform the DNA assembly. The bioinformatic tool used here is Megahit. The forward and reverse trimmed sequence needs to be assembled to obtain a whole genome, which is used for the further analysis to predict the set of species present in the sample.
-
+The purpose of this analysis is to assemble the DNA. Megahit is the bioinformatics tool that is being used here. To acquire a full genome, which is needed for additional analysis to figure out the set of species present in the sample, the forward and reverse trimmed sequences must be assembled.
+The parameters used here is 
 
