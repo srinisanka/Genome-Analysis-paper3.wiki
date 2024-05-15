@@ -96,6 +96,19 @@ The quality of a genomic assembly is evaluated by Metaquast. It requires many as
 Following assembly, the organisms in the sample must be identified and sorted into different bins according to how similar they are. For this study, the software  Metabat was used, which integrates empirical probabilistic distances of tetranucleotide frequency and genome abundance. Fasta files were used as the input and the output, respectively. There were 26 bins produced.
 
 **Binning Evaluation**
+CheckM provides a range of tools for assessing genome quality while working with metagenomes. It gives you a rough taxonomic ID, calculates the completeness and contamination, and provides you with a number of basic genome/bin statistics.
 
+**Annotation**
+Numerous methods for annotating bacterial genomes are included in the Prokka tool pipeline. It combines structural and functional annotation by predicting and identifying genetic components encoded in the genome[7]. This application uses fasta files as input and outputs gff files among other things.The following were the parameters used:
 
+--kingdom: although archaea was specified in the identical circumstances, bacteria is the default value.
+--prefix: output file name.
 
+**Phylogenetic Placements**
+Phyloplan is a program that uses information from the entire genome to reconstruct phylogenetic trees with a high degree of precision and resolution. It is especially advised for metagenomic analyses.
+
+**BWA Mapping**
+As long as low-divergent sequences lack an exon-intron structure, they can be mapped using BWA against a reference genome. It will be widely used in these labs for a number of purposes, including mapping reads against assembled genomes. We used the most recent approach, BWA-MEM, which is generally recommended for high-quality queries due to its speed and accuracy. Local alignment is achieved by the BWA-MEM algorithm. Multiple primary alignments for different portions of the query sequence could be produced by it. This is a necessary feature for long sequences. But other tools don't work with split alignments, like Picard's markDuplicates.
+
+**Expression Analysis**
+Once RNA reads have been mapped to a reference, you may want to determine the number of reads that map to distinct genomic features (genes) or to a particular contig, for example. That's a crucial step in performing a differential expression study and examining the expression of specific genes.
