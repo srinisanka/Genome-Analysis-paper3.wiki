@@ -18,7 +18,7 @@ The results for Quality check(Fastqc) of Trimmed DNA, Untrimmed RNA and Trimmed 
  
 Per base quality of Trimmed DNA sample(SRR4342129_1)
  
-![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/91c4d963-d2a5-4880-8fe0-b51d73e5d1d
+![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/91c4d963-d2a5-4880-8fe0-b51d73e5d1d)
 
 Per base quality of Untrimmed RNA sample(SRR4342137_1)
 
