@@ -16,21 +16,19 @@
 
 The results for Quality check(Fastqc) of Trimmed DNA, Untrimmed RNA and Trimmed RNA given below
  
-**Trimmed DNA** 
 Per base quality of Trimmed DNA sample(SRR4342129_1)
  
-![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/91c4d963-d2a5-4880-8fe0-b51d73e5d1dd)
+![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/91c4d963-d2a5-4880-8fe0-b51d73e5d1d
 
-**Untrimmed RNA**
 Per base quality of Untrimmed RNA sample(SRR4342137_1)
 
  ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/d07e584a-70ea-4ce8-a7bb-f019e2777173)
 
-**Trimmed RNA(Trimmomatic)**
 Per base quality of Trimmed RNA sample(SRR4342137_1P)
 
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/ecbc6609-bfc1-4b4d-9920-1ffc8b343d4a)
 
+**Interpretation**
 _1. What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
 This text-based file consists of sequences of four lines each. These four lines contain: the sequence identification; the raw sequence letters; the sequence identifier that appears in the first line followed by a "+".
 The quality is stored in ASCII characters, where each character corresponds to a different Q score. The forward and backward reads are indicated by a 1 and a 2, respectively, in the sequence title.
@@ -88,6 +86,7 @@ The DNA that had been trimmed already had sufficient quality. The FastQC analysi
 **Metagenome Assembly**
 The purpose of this analysis is to assemble the DNA. Megahit is the bioinformatics tool that is being used here. To acquire a full genome, which is needed for additional analysis to figure out the set of species present in the sample, the forward and reverse trimmed sequences must be assembled.
 The parameters used here is kmin-1pass and k-list 69,79,89.
+
 
 **Assembly Evaluation**
 The quality of a genomic assembly is evaluated by Metaquast. It requires many assemblies to function and can be used with or without a reference genome for comparison. The contigs produced by the assembly are compared to reference sequences. Final combined fasta files are the input, and fasta files and html reports on the data are the output.
