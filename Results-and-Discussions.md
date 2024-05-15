@@ -94,8 +94,41 @@ The quality of a genomic assembly is evaluated by Metaquast. It requires many as
 **Binning**
 Following assembly, the organisms in the sample must be identified and sorted into different bins according to how similar they are. For this study, the software  Metabat was used, which integrates empirical probabilistic distances of tetranucleotide frequency and genome abundance. Fasta files were used as the input and the output, respectively. There were 26 bins produced.
 
+Bins | Contigs
+-- | --
+Bin_12 | 200
+Bin_10 | 156
+Bin_1 | 247
+Bin_14 | 224
+Bin_13 | 237
+Bin_11 | 62
+Bin_17 | 136
+Bin_15 | 190
+Bin_16 | 200
+Bin_20 | 61
+Bin_19 | 266
+Bin_18 | 353
+Bin_22 | 51
+Bin_2 | 587
+Bin_25 | 102
+Bin_23 | 318
+Bin_3 | 235
+Bin_21 | 696
+Bin_26 | 330
+Bin_5 | 85
+Bin_6 | 304
+Bin_4 | 266
+Bin_7 | 514
+Bin_9 | 98
+Bin_8 | 506
+Bin_24 | 1840
+Total | 8264
+
 **Binning Evaluation**
 CheckM provides a range of tools for assessing genome quality while working with metagenomes. It gives you a rough taxonomic ID, calculates the completeness and contamination, and provides you with a number of basic genome/bin statistics.
+
+![Capture](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/4dbcbaa6-ef32-49df-bef6-0fbf5055ed6b)
+
 
 **Annotation**
 Numerous methods for annotating bacterial genomes are included in the Prokka tool pipeline. It combines structural and functional annotation by predicting and identifying genetic components encoded in the genome[7]. This application uses fasta files as input and outputs gff files among other things.The following were the parameters used:
@@ -105,6 +138,7 @@ Numerous methods for annotating bacterial genomes are included in the Prokka too
 
 **Phylogenetic Placements**
 Phyloplan is a program that uses information from the entire genome to reconstruct phylogenetic trees with a high degree of precision and resolution. It is especially advised for metagenomic analyses.
+![Phylogency](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/a20a18ed-53b0-4420-a5ac-a9fb6aa9c856)
 
 **BWA Mapping**
 As long as low-divergent sequences lack an exon-intron structure, they can be mapped using BWA against a reference genome. It will be widely used in these labs for a number of purposes, including mapping reads against assembled genomes. We used the most recent approach, BWA-MEM, which is generally recommended for high-quality queries due to its speed and accuracy. Local alignment is achieved by the BWA-MEM algorithm. Multiple primary alignments for different portions of the query sequence could be produced by it. This is a necessary feature for long sequences. But other tools don't work with split alignments, like Picard's markDuplicates.
