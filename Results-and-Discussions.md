@@ -161,8 +161,7 @@ Few Counts:
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/9cb41a27-244f-448f-8ae7-9591b4355f96)
 
 **Conclusion**
-The SAR406 (which expresses genes for nitrate reduction and reduction to ammonia) and SAR202 (expression related to nitrate and reduction in nitrate oxide) clade are the primary genes that are responsible for adaptations in hypoxic circumstances.The nitrogen cycling of MGII (Marine Group ii of Eukarchaeota), which does not require oxygen, allows it to adapt to hypoxic environments.
-
+Two major genetic groups that contribute to adaptations in low-oxygen environments include the SAR406 clade, which is recognized for genes involved in reducing nitrate to ammonia, and the SAR202 clade, which is linked to nitrate and nitric oxide reduction. Furthermore, the ability of Marine Group II Eukaryotes (MGII) to cycle nitrogen allows them to function in oxygen-free settings and adapt to hypoxic conditions.
 
 **References**
 1.[FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) 
