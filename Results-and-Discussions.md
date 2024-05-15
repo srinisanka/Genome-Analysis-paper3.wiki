@@ -9,11 +9,10 @@
 * Expression Analysis of different bins
 
 **Reads Preprocessing** :
- The start of the raw data analysis process to ensure its quality. Here, FastQCwas used to assess the quality of the DNA and RNA data. Illumina was utilized to sequence the metagenome sequences used in this experiment (Paired.fastqc files). Following quality control, the RNA was trimmed using Trimmomatic, which eliminated the following
+ The start of the raw data analysis process to ensure its quality. Here, FastQC was used to assess the quality of the DNA and RNA data. Following quality control, the RNA was trimmed using Trimmomatic, which eliminated the following
 1. Adapter sequences
-2. The leading and trailing bases with quality below 3
-3. Sequences where the average quality per base is below 5 in a 4-base wide sliding window
-4. All read shorter than 36 bases
+2. The leading and trailing bases with quality score below 20
+3. Sequences where the average quality per base is below  in a 4-base wide sliding window wher the quality score drops below 15
 
 The results for Quality check(Fastqc) of Trimmed DNA, Untrimmed RNA and Trimmed RNA given below
  
@@ -51,7 +50,7 @@ When assessing the sequencing read quality, it is imperative to take into accoun
 8. Quality Distribution Across Reads
 
 _4.How is the quality of your data?_
-All the DNA and RNA sequences are of good quality. The Q scores indicate the same. The scores lie between 30 to 40.
+All the DNA and RNA sequences are of good quality. The Q scores are good for trimmed DNA and RNA. The scores lie between 30 to 40.
 
 _5. How important is read preprocessing for downstream analyses and why?_
 For downstream analysis in next-generation sequencing (NGS) workflows, read preparation is essential for a number of reasons.
@@ -79,3 +78,16 @@ _9. How is the quality of your data after trimming?_
 The quality depends on the Phred scores(Q). Any sequence with a score of 20 is considered a bad quality. In this case, the scores lie in the range of 30-40, which states that the quality of the sequences are good.
 
 _10. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?_
+The quality threshold chooses for LEADING:20/TRAILING:20/SLIDINGWINDOW:4:15
+LEADING:20  Trims the beginning of each read to remove bases that fall below a quality score of 20.
+TRAILING:20 Trims the end of each read to remove bases below a quality score of 20.
+SLIDING WINDOW:4:15 Checks the average quality within a sliding window of 4 bases. If the average quality within this window drops below 15, the base at the beginning of the window and all bases following it are trimmed off.
+
+**Conclusion**
+The DNA that had been trimmed already had sufficient quality. The FastQC analysis revealed that the untrimmed RNA's quality was insufficient for further processing. The read quality have much improved after trimming. In RNA trimmed data the quality is low in unpaired ends than paired ends.
+
+
+**Metagenome Assembly**
+This analysis is to perform the DNA assembly. The bioinformatic tool used here is Megahit. The forward and reverse trimmed sequence needs to be assembled to obtain a whole genome, which is used for the further analysis to predict the set of species present in the sample.
+
+
