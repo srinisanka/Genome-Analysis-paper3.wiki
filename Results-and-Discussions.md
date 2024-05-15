@@ -61,6 +61,21 @@ For downstream analysis in next-generation sequencing (NGS) workflows, read prep
 4. Improvement of Novo Assembly Etc.
 
 _6. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?_
-Issues:
+Issues in my RNA untrimmed data:
+Deviation from a balaced base composition across the sequence length.
+Per sequence GC content: Biased amplification
+Duplication levels:May indicate over amplification during PCR 
+Adapter content:can interfere with read mapping and contig Assembly
+These are the problems caused during subsequent analyses.
 
+_7. How many reads have been discarded after trimming?_
+The RNA before trimming sums up to a total of 13,04,686 sequences, which is reduced to 8,28,568. On the whole 4,76,118 sequences have been discarded.
 
+_8. How can this affect your future analyses and results?_
+
+The outcomes would get better if the adapters and poor base calls were removed. It would yield results that are less likely to be inaccurate and more accurate. The results would also be affected by the loss of so much data if there were a smaller transcriptome or fewer expressions. Thus, there are trade-offs between the amount and quality of reads. Should a sizable portion of the data be removed, the output would still contain the majority of the readings. Consequently, the analyses shouldn't be significantly harmed by it.
+
+_9. How is the quality of your data after trimming?_
+The quality depends on the Phred scores(Q). Any sequence with a score of 20 is considered a bad quality. In this case, the scores lie in the range of 30-40, which states that the quality of the sequences are good.
+
+_10. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?_
