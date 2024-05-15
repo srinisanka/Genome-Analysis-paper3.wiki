@@ -31,10 +31,10 @@ Per base quality of Trimmed RNA sample(SRR4342137_1P)
 
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/ecbc6609-bfc1-4b4d-9920-1ffc8b343d4a)
 
-**Interpretation**
+Interpretation:
 From the images, we can observe that the RNA trimmed and untrimmed data significantly differ in the FASTQC results. In essence, the Q scores are crucial for determining the data's quality. Numerous warnings in the adaptor content and duplication levels for RNA untrimmed data suggest that the quality check failed. The two trimmed samples are of generally acceptable quality, with content similarity and a sequence quality score of about 35–40 showing important strengths. When poor quality data is used for further analysis, many issues arise. For instance, in this case of RNA untrimmed data, there are high levels of duplication and adaptor contents, which can disrupt read mapping and contig assembly and result in excessive amplification during PCR.
 
-**Conclusion**
+Conclusion:
 The DNA that had been trimmed already had sufficient quality. The FastQC analysis revealed that the untrimmed RNA's quality was insufficient for further processing. The read quality is good after trimming and it helps in improved accuracy in gene identification and genomic interpretations. These processes are necessary to comprehend the genetic and metabolic diversity of the bacterioplankton in the dead zone and provide insights into the nutrition cycling under low oxygen conditions.
 
 
@@ -45,15 +45,17 @@ The parameters used here is kmin-1pass and k-list 69,79,89. The outfiles we get 
 Interpretation:
 Through the assembly of this bacterioplankton lineage, we can gain insight into the genetic modifications that enable them to survive in areas with low oxygen levels. Despite their small size, these are very important to the marine ecosystem.They aid in the decomposition of organic materials, which facilitates comprehension of their ecological functions. 146770 contigs, total 169547958 bp, min 100 bp, max 158764 bp, average 722 bp, N50 1269 bp, and L50 29592 bp are the data that were obtained. The comparatively large number of contigs points to a fragmented assembly or complex ecology. This shows the total assembled genomic material and the sum of the lengths of all contigs. The rate to which this length differs from the anticipated genome sizes in your sample can provide information about the completeness of the coverage. The large variation in contig sizes may be a sign of variations in the efficiency of the assembly process throughout the genome.L50 of 29,592 contigs: This number indicates that at least 50% of the genome is made up of 29,592 of the biggest contigs. The low N50 value and high L50 value highlight the assembly's shattered structure even more.
 
-**Conclusion**
+Conclusion:
 The metagenome assemblies produced more contigs of shorter length than the assembly in the paper, despite their success. As anticipated, only one sample was used for each assembly rather than the six DNA sequence files as used in the paper. The assembly's quality is greatly affected by the values chosen for k. Our two DNA samples were assigned the same values as Thrash et al. used in order to guarantee accurate results. Lower k- or k-step values would have required more time to compute, but they might have also resulted in longer average contigs. 
 
 **Assembly Evaluation**
 The quality of a genomic assembly is evaluated by Metaquast. It requires many assemblies to function and can be used with or without a reference genome for comparison. The contigs produced by the assembly are compared to reference sequences. Final combined fasta files are the input, and fasta files and html reports on the data are the output.[4]
+
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/28f6d876-fe63-43b0-a8c9-2aba34922d59)
 
 
-Interpretation: By ensuring the accuracy of the genetic maps we generate of bacterioplankton, Metaquast enables researchers to more precisely investigate how this lineage can adapt and thrive in low-oxygen environments. They may have metabolic pathways that enable them to endure hypoxia.N50: This is relatively low, indicating that half of the total genome is contained in contigs that are 1269 bp or shorter. A higher N50 is generally sought as it indicates a more contiguous assembly.L50: A large number here also points to fragmentation, as it takes nearly 30,000 contigs to cover 50% of the assembly.Might consider using binning strategies to cluster contigs into genome bins, which could then be separately assessed and potentially improve the functional and taxonomic resolution for further analysis.
+Interpretation:
+ By ensuring the accuracy of the genetic maps we generate of bacterioplankton, Metaquast enables researchers to more precisely investigate how this lineage can adapt and thrive in low-oxygen environments. They may have metabolic pathways that enable them to endure hypoxia.N50: This is relatively low, indicating that half of the total genome is contained in contigs that are 1269 bp or shorter. A higher N50 is generally sought as it indicates a more contiguous assembly.L50: A large number here also points to fragmentation, as it takes nearly 30,000 contigs to cover 50% of the assembly.Might consider using binning strategies to cluster contigs into genome bins, which could then be separately assessed and potentially improve the functional and taxonomic resolution for further analysis.
 
 Conclusion:
 Given the source of our reference genomes, it is not surprising that there are so few aligned bases or contigs, according to the evaluation conducted with MetaQuast. We expected low alignment values to the reference genomes since the sample most likely contained uncultivated bacteria. Choosing the reference genomes separately could improve (i.e., yield more alignments) the MetaQuast results. Evaluating the quality of a de novo metagenome from an environment that has not been extensively investigated previously is a difficult task.
@@ -151,6 +153,7 @@ Interpretation:
 In this study, RNA-Seq data was analyzed using HTSeq. The counts obtained from this tool aid in comprehending alterations in various environmental circumstances, and studies were able to determine which genes were responsive to oxygen availability (regarding the adaptations in oxic or hypoxic situations).
 
 Few Counts:
+
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/71be4c3c-3882-44d7-bdd7-0582f4b4f67b)
 
 ![image](https://github.com/srinisanka/Genome-Analysis-paper3/assets/165164623/4f110048-a0fd-4562-b1e2-f210653703af)
