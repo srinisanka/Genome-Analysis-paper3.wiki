@@ -87,5 +87,15 @@ The DNA that had been trimmed already had sufficient quality. The FastQC analysi
 
 **Metagenome Assembly**
 The purpose of this analysis is to assemble the DNA. Megahit is the bioinformatics tool that is being used here. To acquire a full genome, which is needed for additional analysis to figure out the set of species present in the sample, the forward and reverse trimmed sequences must be assembled.
-The parameters used here is 
+The parameters used here is kmin-1pass and k-list 69,79,89.
+
+**Assembly Evaluation**
+The quality of a genomic assembly is evaluated by Metaquast. It requires many assemblies to function and can be used with or without a reference genome for comparison. The contigs produced by the assembly are compared to reference sequences. Final combined fasta files are the input, and fasta files and html reports on the data are the output.
+
+**Binning**
+Following assembly, the organisms in the sample must be identified and sorted into different bins according to how similar they are. For this study, the software  Metabat was used, which integrates empirical probabilistic distances of tetranucleotide frequency and genome abundance. Fasta files were used as the input and the output, respectively. There were 26 bins produced.
+
+**Binning Evaluation**
+
+
 
